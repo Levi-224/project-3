@@ -13,7 +13,7 @@
 # to change depending on the environment.
 
 
-
+*.pem
 *.tfvars
 
 
